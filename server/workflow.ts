@@ -188,7 +188,7 @@ export async function review(
     unavailable("Identity check failed."),
   );
   const checks = [inventory, match, alerts];
-  const result = await dispatch(
+  const result = await dispatch<Finding[], Recommendation>(
     s,
     synthesis,
     checks,
